@@ -44,7 +44,7 @@ local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "CaioHub"
 ScreenGui.Parent = game.CoreGui
 
--- Ícone principal C red
+-- Ícone principal hub red
 local Icon = Instance.new("TextButton")
 Icon.Size = UDim2.new(0,50,0,50)
 Icon.Position = UDim2.new(0,50,0,50)
