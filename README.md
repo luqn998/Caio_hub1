@@ -160,7 +160,7 @@ end)
 
 -- Função teleguiado atravessando obstáculos
 function moveToPosition(targetPos,speed)
-    speed = speed or 20
+    speed = speed or 38
     while hrp and (hrp.Position - targetPos).Magnitude > 0.5 do
         local direction = (targetPos - hrp.Position)
         local distance = direction.Magnitude
